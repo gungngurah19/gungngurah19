@@ -19,57 +19,61 @@ Develop Baremetal Operating System (Rust no_std & Assembly), Framework (DSL JS N
 
 ### Languages
 <p>
-  <img src="https://shields.io" alt="Rust">
-  <img src="https://shields.io" alt="Assembly">
-  <img src="https://shields.io" alt="C">
-  <img src="https://shields.io" alt="C++">
-  <img src="https://shields.io" alt="C#">
-  <img src="https://shields.io" alt="HTML5">
-  <img src="https://shields.io" alt="CSS3">
-  <img src="https://shields.io" alt="JavaScript">
-  <img src="https://shields.io" alt="Python">
-  <img src="https://shields.io" alt="Java">
-  <img src="https://shields.io" alt="Kotlin">
-  <img src="https://shields.io" alt="Dart">
-  <img src="https://shields.io" alt="PHP">
-  <img src="https://shields.io" alt="Lua">
+  <img src="img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="img.shields.io/badge/Assembly-654FF0?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly">
+  <img src="img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
+  <img src="img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+  <img src="img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
+  <img src="img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua">
 </p>
 
 ### Frameworks & Libraries
 <p>
-  <img src="https://shields.io" alt="Laravel">
-  <img src="https://shields.io" alt="Flutter">
-  <img src="https://shields.io" alt="Tailwind CSS">
-  <img src="https://shields.io" alt="Bootstrap">
+  <img src="img.shields.io/badge/Laravel-EF4135?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
 </p>
 
 ### Tools, IDEs & Emulators
 <p>
-  <img src="https://shields.io" alt="Git">
-  <img src="https://shields.io" alt="GitHub">
-  <img src="https://shields.io" alt="QEMU">
-  <img src="https://shields.io" alt="VS Code">
-  <img src="https://shields.io" alt="Visual Studio">
-  <img src="https://shields.io" alt="Android Studio">
-  <img src="https://shields.io" alt="IntelliJ IDEA">
-  <img src="https://shields.io" alt="NetBeans">
-  <img src="https://shields.io" alt="XAMPP">
+  <img src="img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="img.shields.io/badge/QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white" alt="QEMU">
+  <img src="img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code">
+  <img src="img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" alt="Visual Studio">
+  <img src="img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">
+  <img src="img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
+  <img src="img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white" alt="NetBeans">
+  <img src="img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP">
 </p>
 
 ### Database & Design
 <p>
-  <img src="https://shields.io" alt="MySQL">
-  <img src="https://shields.io" alt="Figma">
-  <img src="https://shields.io" alt="FlutterFlow">
+  <img src="img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+  <img src="img.shields.io/badge/FlutterFlow-0099FF?style=for-the-badge&logo=flutter&logoColor=white" alt="FlutterFlow">
 </p>
 
 ---
 
+## Featured Projects
+> 🚧 *Coming soon — stay tuned for upcoming projects!*
+
+---
 
 ## GitHub Statistics
 <p align="center">
-  <img src="https://vercel.app" height="170" alt="GitHub Stats">
-  <img src="https://vercel.app" height="170" alt="Top Languages">
+  <img src="github-readme-stats.vercel.app/api?username=HuTao161&show_icons=true&count_private=true&hide_title=true&theme=rose_pine" height="170" alt="GitHub Stats">
+  <img src="github-readme-stats.vercel.app/api/top-langs/?username=HuTao161&layout=compact&langs_count=6&hide_title=true&theme=rose_pine" height="170" alt="Top Languages">
 </p>
 
 <p align="center">
@@ -77,3 +81,13 @@ Develop Baremetal Operating System (Rust no_std & Assembly), Framework (DSL JS N
 </p>
 
 ---
+
+## Random Developer Thought
+<p align="center">
+  <img src="https://demolab.com" alt="Typing SVG">
+</p>
+
+<p align="center">
+  🦋 <strong>Thanks for visiting my profile!</strong> 🦋<br><br>
+  <img src="https://komarev.com" alt="Profile Views">
+</p>

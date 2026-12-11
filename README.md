@@ -3,7 +3,7 @@
 <p align="center"> <code>Creator of QungenOS & Vericito JS
 Develop Baremetal Operating System (Rust no_std & Assembly), Framework (DSL JS Native), Dekstop, Mobile & Web Apps </code> </p>
 
-<p align="center"> <img src="images/817684876129036324.jpg" alt="Hu Tao" width="850"> </p> <p align="center"> <strong>Full-Stack Software Engineer</strong> </p> <p align="center"> Handle on OSDev | FrameworkDev | Desktop Apps | Mobile Apps | Web Apps </p> <p align="center"> <em>Ngoding kalo mut aja, jangan lupa mamam.</em> </p>
+<p align="center"> <img src="images/HuTaoWallpaper_WhiteFlower_2.5K.jpg" alt="Hu Tao" width="850"> </p> <p align="center"> <strong>Full-Stack Software Engineer</strong> </p> <p align="center"> Handle on OSDev | FrameworkDev | Desktop Apps | Mobile Apps | Web Apps </p> <p align="center"> <em>Ngoding kalo mut aja, jangan lupa mamam.</em> </p>
 
 About Me :
 - I'm 17 years old 👦.

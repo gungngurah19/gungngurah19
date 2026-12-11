@@ -1,9 +1,9 @@
-<em> Hello World!, I'm Ida Anake Agoeng Ngoerah Bagoes Baswara Atmadjaja AKA Agung Ngurah </em>
+<em> Hey there, I'm Ida Anake Agoeng Ngoerah Bagoes Baswara Atmadjaja AKA Agung Ngurah </em>
 
-<p align="center"> <code>Creator of Vericito JS
-Join to Framework, AI, and Dekstop Apps with custom DSL (Base on Native JavaScript)</code> </p>
+<p align="center"> <code>Creator of QungenOS & Vericito JS
+Develop Baremetal Operating System (Rust no_std & Assembly), Framework (DSL JS Native), Dekstop Apps, Mobile Apps, Web Apps </code> </p>
 
-<p align="center"> <img src="images/hutao-ban.png" alt="Hu Tao" width="850"> </p> <p align="center"> <strong>💻 Full-Stack Software Engineer</strong> </p> <p align="center"> Handle on 🌐 Website | 📱 Mobile Apps | 🖥️ Desktop Apps | 👾 Game 2D/3D | 🎨 UI/UX Design</p> <p align="center"> <em>Ngoding kalo mut aja, jangan lupa mamam.</em> </p>
+<p align="center"> <img src="images/hutao-ban.png" alt="Hu Tao" width="850"> </p> <p align="center"> <strong>Full-Stack Software Engineer</strong> </p> <p align="center"> Handle on OSDev | FrameworkDev | Desktop Apps | Mobile Apps | Web Apps </p> <p align="center"> <em>Ngoding kalo mut aja, jangan lupa mamam.</em> </p>
 
 About Me :
 - I'm 17 years old 👦.
